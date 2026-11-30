@@ -1,6 +1,6 @@
 <script setup>
 defineProps({
-  variant: { type: String, default: 'primary' }, // primary | ghost
+  variant: { type: String, default: 'primary' }, // primary | ghost | light
   to: { type: [String, Object], default: null }, // lien interne si renseigné
 })
 </script>
@@ -19,5 +19,8 @@ defineProps({
   font-size: var(--fs-400); cursor: pointer; text-decoration: none; }
 .btn--primary { background: var(--color-primary); color: var(--color-primary-contrast); }
 .btn--ghost { background: transparent; color: var(--color-primary); }
+/* pour les fonds colorés (ex. bandeau d'accueil vert) */
+.btn--light { background: var(--color-surface); color: var(--color-primary);
+  border-color: var(--color-surface); font-weight: 600; }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
 </style>

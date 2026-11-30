@@ -9,7 +9,7 @@ const emit = defineEmits(['search'])
   <form class="search" role="search" @submit.prevent="emit('search', model)">
     <label for="q" class="sr-only">Rechercher un livre</label>
     <input id="q" v-model="model" type="search" placeholder="Titre, auteur…" />
-    <BaseButton type="submit">Rechercher</BaseButton>
+    <BaseButton type="submit" variant="light">Rechercher</BaseButton>
   </form>
 </template>
 
