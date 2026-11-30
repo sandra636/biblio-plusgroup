@@ -1,0 +1,40 @@
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+}
+img { max-width: 100%; height: auto; }
+main { max-width: 72rem; margin: 0 auto; padding: var(--space-4); }
+h1 { font-size: clamp(1.75rem, 4vw + 1rem, 3rem); margin-top: 0; }
+a { color: var(--color-primary); }
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+input, select, textarea, button { font: inherit; }
+input, select, textarea {
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  min-height: 44px;
+  max-width: 100%;
+}
+.field { display: grid; gap: 0.25rem; margin-bottom: var(--space-4); max-width: 32rem; }
+.field__error { color: var(--color-danger); margin: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
+.pagination { display: flex; align-items: center; justify-content: center; gap: var(--space-4); margin-top: var(--space-4); }
+.pagination button { min-height: 44px; min-width: 44px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
