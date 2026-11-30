@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "Roman",
+    "year": 1943,
+    "available": true,
+    "cover": "/covers/petit-prince.svg",
+    "summary": "Un aviateur échoué dans le désert rencontre un petit prince."
+  },
+  {
+    "id": 2,
+    "title": "Germinal",
+    "author": "Émile Zola",
+    "category": "Roman",
+    "year": 1885,
+    "available": false,
+    "cover": "/covers/germinal.svg",
+    "summary": "La vie et la grève des mineurs du nord de la France."
+  },
+  {
+    "id": 3,
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "category": "Roman",
+    "year": 1862,
+    "available": true,
+    "cover": "/covers/miserables.svg",
+    "summary": "Le destin de Jean Valjean dans la France du XIXe siècle."
+  },
+  {
+    "id": 4,
+    "title": "L'Étranger",
+    "author": "Albert Camus",
+    "category": "Roman",
+    "year": 1942,
+    "available": true,
+    "cover": "/covers/etranger.svg",
+    "summary": "Meursault, un homme indifférent face au monde."
+  },
+  {
+    "id": 5,
+    "title": "Matilda",
+    "author": "Roald Dahl",
+    "category": "Jeunesse",
+    "year": 1988,
+    "available": true,
+    "cover": "/covers/matilda.svg",
+    "summary": "Une petite fille surdouée aux pouvoirs surprenants."
+  },
+  {
+    "id": 6,
+    "title": "Harry Potter à l'école des sorciers",
+    "author": "J. K. Rowling",
+    "category": "Jeunesse",
+    "year": 1997,
+    "available": false,
+    "cover": "/covers/harry-potter.svg",
+    "summary": "Un orphelin découvre qu'il est sorcier."
+  },
+  {
+    "id": 7,
+    "title": "Le Petit Nicolas",
+    "author": "Sempé et Goscinny",
+    "category": "Jeunesse",
+    "year": 1960,
+    "available": true,
+    "cover": "/covers/petit-nicolas.svg",
+    "summary": "Les aventures drôles d'un écolier et de ses copains."
+  },
+  {
+    "id": 8,
+    "title": "Charlie et la chocolaterie",
+    "author": "Roald Dahl",
+    "category": "Jeunesse",
+    "year": 1964,
+    "available": true,
+    "cover": "/covers/charlie.svg",
+    "summary": "Un enfant visite une chocolaterie extraordinaire."
+  },
+  {
+    "id": 9,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "Documentaire",
+    "year": 2011,
+    "available": false,
+    "cover": "/covers/sapiens.svg",
+    "summary": "Une brève histoire de l'humanité."
+  },
+  {
+    "id": 10,
+    "title": "Une brève histoire du temps",
+    "author": "Stephen Hawking",
+    "category": "Documentaire",
+    "year": 1988,
+    "available": true,
+    "cover": "/covers/histoire-du-temps.svg",
+    "summary": "Du Big Bang aux trous noirs, expliqué simplement."
+  },
+  {
+    "id": 11,
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "category": "Documentaire",
+    "year": 1980,
+    "available": true,
+    "cover": "/covers/cosmos.svg",
+    "summary": "Un voyage à travers l'univers et la science."
+  },
+  {
+    "id": 12,
+    "title": "La Terre vue du ciel",
+    "author": "Yann Arthus-Bertrand",
+    "category": "Documentaire",
+    "year": 1999,
+    "available": false,
+    "cover": "/covers/terre-vue-du-ciel.svg",
+    "summary": "Photographies aériennes de notre planète."
+  }
+]
